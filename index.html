@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karel Velička</title>
+    <link rel="stylesheet" href="style.css">
+</head>    
+<body>
+    <div class="container">
+
+        <aside class="left-panel">
+            <img src="img/portrait.jpg" alt="My portrait" class="profile-img">
+            <h2>Karel Velička</h2>
+
+            <div class="info-line">
+                <img src="img/location.svg" alt="University" width="20" class="icon">
+                <span>Prague, Czech Republic </span>
+            </div>
+
+            <div class="info-line">
+                <img src="img/university.svg" alt="University" width="20" class="icon">
+                <span> MFF, Charles University </span>
+            </div>
+
+            <div class="info-line">
+                <img src="img/email.svg" alt="Email" width="20" class="icon">
+                <span> karel.velicka@protonmail.com </span>
+            </div>
+
+            <div class="info-line">
+                <img src="img/github.svg" alt="GitHub" width="20" class="icon">
+                <a href="https://github.com/tucnakomet1" target="_blank">GitHub</a>
+            </div>
+        </aside>
+
+        <main class="right-panel">
+            <section class="about">
+                <h1>About me</h1>
+                <p>I'm a computer science student at the <span>Faculty of Mathematics and Physics</span> at <span>Charles University</span> in <span>Prague</span></p>
+                <p>My academic interests lean toward theoretical computer science, particularly cryptography. I'm currently fascinated by zero-knowledge proof systems and related technologies.</p>
+
+<p>Outside of academics, I'm passionate about rock climbing, pole vaulting, running, and pretty much any sport that gets me moving.</p>
+            </section>
+
+            <section class="projects">
+                <h2>University projects</h2>
+                <div class="project-grid">
+                    <div class="project-box" onclick="toggleDetails(this)">
+                        <div class="project-header">
+                            <a href="https://github.com/tucnakomet1/zkVMs-bachelor-thesis" target="_blank">zkVMs benchmarks</a>
+                            <span class="lang-tag">
+                                <span class="lang-dot" style="background-color: #dea584;"></span> Rust
+                            </span>
+                        </div>
+                        <p>Benchmarks of <a href="https://www.succinct.xyz/" style="font-size: 14px;">SP1</a> and <a href="https://risczero.com/" style="font-size: 14px;">RISC Zero</a> zero-knowledge virtual machines.</p>
+                      
+                        <div class="project-footer">
+                            <span class="more-toggle">More ...</span>
+                            <span class="more-icon">&#9660;</span>
+                        </div>
+                      
+                        <div class="project-details" style="display: none;">
+                            <div class="details-text">
+                                <h4>zkVMs benchmarks &mdash; bachelor thesis </h4>
+                                <p>This repository contains benchmarks (Fibonacci, SHA-256, Poseidon, and STARK-to-SNARK) comparing <a style="font-size: 14px;" href="https://www.succinct.xyz/">SP1</a> and <a style="font-size: 14px;" href="https://risczero.com/">RISC Zero</a> zkVMs, developed for my <a href="https://dspace.cuni.cz/handle/20.500.11956/200877" style="font-size: 14px;">bachelor's thesis</a> at Charles University.</p>
+                                <p class="last-commit">Last commit: Aug 2, 2025</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-box" onclick="toggleDetails(this)">
+                        <div class="project-header">
+                            <a href="https://github.com/tucnakomet1/mff-poznamky" target="_blank">MFF notes</a>
+                            <span class="lang-tag">
+                                <span class="lang-dot" style="background-color: #3d6117;"></span> TeX
+                            </span>
+                        </div>
+                        <p> Class notes, exam preparation.</p>
+                      
+                        <div class="project-footer">
+                            <span class="more-toggle">More ...</span>
+                            <span class="more-icon">&#9660;</span>
+                        </div>
+                      
+                        <div class="project-details" style="display: none;">
+                            <div class="details-text">
+                                <h4>MFF notes</h4>
+                                <p>Mainly Czech-language lecture notes and exam questions from the Faculty of Mathematics and Physics, Charles University. The folder for each semester also contains materials for other courses I attended.</p>
+                                <p class="last-commit">Last commit: Feb 17, 2025</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-box" onclick="toggleDetails(this)">
+                        <div class="project-header">
+                            <a href="https://github.com/tucnakomet1/jPass" target="_blank">jPass</a>
+                            <span class="lang-tag">
+                                <span class="lang-dot" style="background-color: #b07219;"></span> Java
+                            </span>
+                        </div>
+                        <p> A simple java password manager.</p>
+                      
+                        <div class="project-footer">
+                            <span class="more-toggle">More ...</span>
+                            <span class="more-icon">&#9660;</span>
+                        </div>
+                      
+                        <div class="project-details" style="display: none;">
+                            <div class="details-text">
+                                <h4>jPass &mdash; Java password manager</h4>
+                                <p>A secure Java 21 password manager with encrypted storage (AES-256 + Argon2d), featuring CLI/TUI interface, auto-clearing clipboard, and password strength analysis. Developed as a credit project for MFF UK's <a href="https://d3s.mff.cuni.cz/teaching/nprg013/" style="font-size: 14px;">NPRG013</a> course.</p>
+                                <p class="last-commit">Last commit: Mar 5, 2024</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-box" onclick="toggleDetails(this)">
+                        <div class="project-header">
+                            <a href="https://github.com/tucnakomet1/btToF" target="_blank">btToF</a>
+                            <span class="lang-tag">
+                                <span class="lang-dot" style="background-color: #b07219;"></span> Java
+                            </span>
+                        </div>
+                        <p> Mobile application communicating with a ToF camera via Bluetooth.</p>
+                      
+                        <div class="project-footer">
+                            <span class="more-toggle">More ...</span>
+                            <span class="more-icon">&#9660;</span>
+                        </div>
+                      
+                        <div class="project-details" style="display: none;">
+                            <img src="https://raw.githubusercontent.com/tucnakomet1/btToF/refs/heads/master/img/player.jpg" alt="btToF video player image." onclick="event.stopPropagation(); showImage(this.src)">
+                            <div class="details-text">
+                                <h4>btToF &mdash; mobile application</h4>
+                                <p>An Android mobile app for remote camera control via Bluetooth or LAN, enabling recording and playback of captured content. Developed as a project for MFF UK's <a style="font-size: 14px;" href="https://d3s.mff.cuni.cz/teaching/nprg045/">NPRG045</a> course.</p>
+                                <p class="last-commit">Last commit: Oct 13, 2024</p>
+                            </div>
+                        </div>
+                    </div>                    
+                </div>
+            </section>
+
+            <section class="projects">
+                <h2>Other projects</h2>
+                <div class="project-grid">
+                    <div class="project-box" onclick="toggleDetails(this)">
+                        <div class="project-header">
+                            <a href="https://github.com/tucnakomet1/Python-Who-Is-On-My-WiFi" target="_blank">Who-Is-On-My-WiFi</a>
+                            <span class="lang-tag">
+                                <span class="lang-dot" style="background-color: #3572a5;"></span> Python
+                            </span>
+                        </div>
+                        <p>A Python console application to detect devices on your WiFi network.</p>
+                      
+                        <div class="project-footer">
+                            <span class="more-toggle">More ...</span>
+                            <span class="more-icon">&#9660;</span>
+                        </div>
+                      
+                        <div class="project-details" style="display: none;">
+                            <img src="https://raw.githubusercontent.com/tucnakomet1/Python-Who-Is-On-My-WiFi/refs/heads/master/images/screenshots/who_1_3.jpg" alt="Scanned network image." onclick="event.stopPropagation(); showImage(this.src)">
+                            <div class="details-text">
+                                <h4>Who is on my WiFi &mdash; wiom</h4>
+                                <p>Who-is-on-my-wifi is a Python3 CLI tool that scans your local network and displays all connected devices. It helps you monitor who is using your WiFi, providing details such as IP and MAC addresses. <br><em>wiom</em> is compatible with both Linux and Windows systems.</p>
+                                <p class="last-commit">Last commit: May 22, 2022</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-box" onclick="toggleDetails(this)">
+                        <div class="project-header">
+                            <a href="https://github.com/tucnakomet1/i2a" target="_blank">i2a</a>
+                            <span class="lang-tag">
+                                <span class="lang-dot" style="background-color: #555555;"></span> C
+                            </span>
+                        </div>
+                        <p>Image to Ascii converter made in C.</p>
+                      
+                        <div class="project-footer">
+                            <span class="more-toggle">More ...</span>
+                            <span class="more-icon">&#9660;</span>
+                        </div>
+                      
+                        <div class="project-details" style="display: none;">
+                            <img src="https://raw.githubusercontent.com/tucnakomet1/i2a/refs/heads/master/images/gandalf_inverted.png" alt="Ascii generated image of Gandalf" onclick="event.stopPropagation(); showImage(this.src)">
+                            <div class="details-text">
+                                <h4>i2a &mdash; Image to Ascii</h4>
+                                <p>Image to Ascii converter written in C.</p>
+                                <p>This tool generates ASCII art from any image and outputs it to a terminal or a text file. Supported formats include <code>png</code>, <code>jpg</code>, and <code>bmp</code>. The project utilizes the <a style="font-size: 14px;" href="https://github.com/nothings/stb" target="_blank">stb library</a> for image processing.</p>
+                                <p class="last-commit">Last commit: Feb 21, 2022</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-box" onclick="toggleDetails(this)">
+                        <div class="project-header">
+                            <a href="https://github.com/tucnakomet1/fractal" target="_blank">Chaos in stb</a>
+                            <span class="lang-tag">
+                                <span class="lang-dot" style="background-color: #555555;"></span> C
+                            </span>
+                        </div>
+                        <p>A C library for generating fractals and attractors with multiple output options.</p>
+                      
+                        <div class="project-footer">
+                            <span class="more-toggle">More ...</span>
+                            <span class="more-icon">&#9660;</span>
+                        </div>
+                      
+                        <div class="project-details" style="display: none;">
+                            <img src="https://raw.githubusercontent.com/tucnakomet1/fractal/refs/heads/master/src/Attractors/Thomas/examples/thomas_attractor.png" alt="Generated image of a Thomas attractor using stb." onclick="event.stopPropagation(); showImage(this.src)">
+                            <div class="details-text">
+                                <h4>Chaos in stb &mdash; fractals</h4>
+                                <p>This project simulates mathematical fractals and chaotic attractors, offering three visualization methods: ASCII art in the terminal, image rendering (via the <a href="https://github.com/nothings/stb" style="font-size: 14px;" target="_blank">stb library</a>), and real-time display using SDL.</p>
+                                <p class="last-commit">Last commit: Aug 1, 2023</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-box" onclick="toggleDetails(this)">
+                        <div class="project-header">
+                            <a href="https://github.com/tucnakomet1/ad-caelum" target="_blank">Ad Caelum</a>
+                            <span class="lang-tag">
+                                <span class="lang-dot" style="background-color: #178600;"></span> C#
+                            </span>
+                        </div>
+                        <p> Dungeon Crawl Pixel art Game initially made in 48 hours.</p>
+                      
+                        <div class="project-footer">
+                            <span class="more-toggle">More ...</span>
+                            <span class="more-icon">&#9660;</span>
+                        </div>
+                      
+                        <div class="project-details" style="display: none;">
+                            <img src="https://img.itch.zone/aW1hZ2UvMjA1NzQ3NS8xMjExMTk2MC5wbmc=/original/nRhDhV.png" alt="Image of the playgame." onclick="event.stopPropagation(); showImage(this.src)">
+                            <div class="details-text">
+                                <h4>Ad Caelum</h4>
+                                <p>A game developed in 48 hours during <a href="https://mirazzle.itch.io/ad-caelum" style="font-size: 14px;">Matfyz Spring Jam.</a> </p>
+                                <p>Ad Caelum (=To The Sky) is a fast paced dungeon crawl bullet hell. Your main goal is to either talk (not really) or stab and shoot your way through  a series of mini dungeons. The final boss is worth the struggle.</p>
+                                <p class="last-commit">Last commit: Sep 27, 2023</p>
+                            </div>
+                        </div>
+                    </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="imageOverlay" class="image-overlay" onclick="closeImage()">
+        <img id="fullImage" src="" alt="Full view">
+    </div>      
+    
+    <script>
+
+        function toggleDetails(box) {
+            box.classList.toggle("expanded");
+            const details = box.querySelector(".project-details");
+            if (details.style.display === "flex") {
+                details.style.display = "none";
+            } else {
+                details.style.display = "flex";
+            }
+        }
+
+        function showImage(imgSrc) {
+            const overlay = document.getElementById("imageOverlay");
+            const fullImg = document.getElementById("fullImage");
+            fullImg.src = imgSrc;
+            overlay.classList.add("active");
+        }
+
+        
+        function closeImage() {
+            const overlay = document.getElementById("imageOverlay");
+            overlay.classList.remove("active");
+            setTimeout(() => {
+                document.getElementById("fullImage").src = "";
+            }, 300); // wait for transition
+        }
+    </script>
+</body>
+</html>
+
