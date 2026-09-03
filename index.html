@@ -32,15 +32,20 @@
                 <img src="img/github.svg" alt="GitHub" width="20" class="icon">
                 <a href="https://github.com/tucnakomet1" target="_blank">GitHub</a>
             </div>
+
+            <div class="info-line">
+                <img src="img/linkedin.svg" alt="LinkedIn" width="20" class="icon">
+                <a href="https://www.linkedin.com/in/karel-velička-38a68a258" target="_blank">LinkedIn</a>
+            </div>
         </aside>
 
         <main class="right-panel">
             <section class="about">
                 <h1>About me</h1>
-                <p>I'm a computer science student at the <span>Faculty of Mathematics and Physics</span> at <span>Charles University</span> in <span>Prague</span></p>
-                <p>My academic interests lean toward theoretical computer science, particularly cryptography. I'm currently fascinated by zero-knowledge proof systems and related technologies.</p>
+                <p>I am a Master's student in <span>Discrete Models and Algorithms</span> at the <span>Faculty of Mathematics and Physics</span>, <span>Charles University</span> in <span>Prague</span>, where I also completed my Bachelor's degree in <span>General Computer Science</span>.</p>
+                <p>My academic interests lean toward theoretical computer science, particularly cryptography. I'm currently fascinated by zero-knowledge proof systems, lattice cryptography, and related technologies.</p>
 
-<p>Outside of academics, I'm passionate about rock climbing, pole vaulting, running, and pretty much any sport that gets me moving.</p>
+                <p>Outside of academics, I'm passionate about running, rock climbing, pole vaulting, and pretty much any sport that gets me moving.</p>
             </section>
 
             <section class="projects">
@@ -146,6 +151,31 @@
                 <div class="project-grid">
                     <div class="project-box" onclick="toggleDetails(this)">
                         <div class="project-header">
+                            <a href="https://github.com/tucnakomet1/Linux-Power-Toys" target="_blank">Linux PowerToys</a>
+                            <span class="lang-tag">
+                                <span class="lang-dot" style="background-color: #dea584;"></span> Rust
+                            </span>
+                        </div>
+                        <p> Linux based Microsoft's PowerToys utilities for XFCE desktop enviroment. </p>
+                      
+                        <div class="project-footer">
+                            <span class="more-toggle">More ...</span>
+                            <span class="more-icon">&#9660;</span>
+                        </div>
+                      
+                        <div class="project-details" style="display: none;">
+                            <img src="https://raw.githubusercontent.com/tucnakomet1/Linux-Power-Toys/main/img/showcase/dark_mode.png" alt="Ascii generated image of Gandalf" onclick="event.stopPropagation(); showImage(this.src)">
+                            <div class="details-text">
+                                <h4>Linux PowerToys</h4>
+                                <p>A collection of utilities to enhance the user experience on Linux inspired by <a href="https://github.com/microsoft/PowerToys" style="font-size: 14px;">Microsoft's PowerToys</a>.</p>
+                                <p>This project brings <em>Advanced Paste, Awake, Color Picker, FancyZones, Image Resizer, Quick Accent, Screen Ruler</em> and <em>ZoomIt</em> to Linux users.</p>
+                                <p class="last-commit">Last commit: Apr 5, 2026</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-box" onclick="toggleDetails(this)">
+                        <div class="project-header">
                             <a href="https://github.com/tucnakomet1/Python-Who-Is-On-My-WiFi" target="_blank">Who-Is-On-My-WiFi</a>
                             <span class="lang-tag">
                                 <span class="lang-dot" style="background-color: #3572a5;"></span> Python
@@ -167,7 +197,7 @@
                             </div>
                         </div>
                     </div>
-                    
+
                     <div class="project-box" onclick="toggleDetails(this)">
                         <div class="project-header">
                             <a href="https://github.com/tucnakomet1/i2a" target="_blank">i2a</a>
@@ -192,6 +222,31 @@
                             </div>
                         </div>
                     </div>
+                    
+                    <div class="project-box" onclick="toggleDetails(this)">
+                        <div class="project-header">
+                            <a href="https://github.com/tucnakomet1/RelayRunPlanner" target="_blank">RelayRunPlanner</a>
+                            <span class="lang-tag">
+                                <span class="lang-dot" style="background-color: #f1e05a;"></span> JavaScript
+                            </span>
+                        </div>
+                        <p>A web application for real-time display of times, for optimizing runner segment schedules and much more, for races such as the <a href="https://www.vltavarun.cz/" style="font-size: 14px;">Vltava Run</a>, <a href="https://www.jizerun.cz/" style="font-size: 14px;">JizeRun</a>, etc. </p>
+                      
+                        <div class="project-footer">
+                            <span class="more-toggle">More ...</span>
+                            <span class="more-icon">&#9660;</span>
+                        </div>
+                      
+                        <div class="project-details" style="display: none;">
+                            <img src="https://raw.githubusercontent.com/tucnakomet1/RelayRunPlanner/main/img/main_window.png" onclick="event.stopPropagation(); showImage(this.src)">
+                            <div class="details-text">
+                                <h4>RelayRunPlanner</h4>
+                                <p>Web application for managing, mathematically optimizing, and logistically planning long relay races (e.g., Vltava Run, 250 Českým rájem).</p>
+                                <p>All calculations take place directly in the browser — race data is stored locally in localStorage.</p>
+                                <p class="last-commit">Last commit: May 18, 2026</p>
+                            </div>
+                        </div>
+                    </div>
 
                     <div class="project-box" onclick="toggleDetails(this)">
                         <div class="project-header">
@@ -213,6 +268,33 @@
                                 <h4>Chaos in stb &mdash; fractals</h4>
                                 <p>This project simulates mathematical fractals and chaotic attractors, offering three visualization methods: ASCII art in the terminal, image rendering (via the <a href="https://github.com/nothings/stb" style="font-size: 14px;" target="_blank">stb library</a>), and real-time display using SDL.</p>
                                 <p class="last-commit">Last commit: Aug 1, 2023</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-box" onclick="toggleDetails(this)">
+                        <div class="project-header">
+                            <a href="https://github.com/tucnakomet1/Slovnik-cizich-slov-a-synonym" target="_blank">Slovník cizích slov a synonym</a>
+                            <span class="lang-tag">
+                                <span class="lang-dot" style="background-color: #b07219;"></span> Java
+                            </span>
+                        </div>
+                        <p> Offline Android app: Dictionary of Foreign Words and Synonyms. The data source is <a href="https://slovnik-cizich-slov.abz.cz/" style="font-size: 14px;">ABZ</a>. </p>
+                      
+                        <div class="project-footer">
+                            <span class="more-toggle">More ...</span>
+                            <span class="more-icon">&#9660;</span>
+                        </div>
+                      
+                        <div class="project-details" style="display: none;">
+                            <img src="https://raw.githubusercontent.com/tucnakomet1/Slovnik-cizich-slov-a-synonym/main/img/results.png" alt="Ascii generated image of Gandalf" onclick="event.stopPropagation(); showImage(this.src)">
+                            <div class="details-text">
+                                <h4>Slovník cizích slov a synonym</h4>
+                                <p>An offline Android app for looking up Czech synonyms and foreign words.</p>
+                                <p>The app searches for both synonyms for Czech words and translations/definitions of words of foreign origin.</p>
+                                <p>The home screen displays a random word to broaden your horizons.</p>
+                                <p>The app lets you save your favorite words.</p>
+                                <p class="last-commit">Last commit: Mar 6, 2026</p>
                             </div>
                         </div>
                     </div>
